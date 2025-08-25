@@ -7,9 +7,9 @@ Personal reimplementation of the lightweight **SegFormer-B0** model, originally 
 > *Advances in Neural Information Processing Systems (NeurIPS), 2021.*
 > [Paper Link](https://arxiv.org/abs/2105.15203)
 
-<img src="media/example1.png" width="550" />
-<img src="media/example2.png" width="550" />
-<img src="media/example3.png" width="550" />
+<img src="media/example1.png" />
+<img src="media/example2.png" />
+<img src="media/example3.png" />
 
 ## Project Goals
 - Recreate a **lightweight semantic segmentation model** (B0 variant) from the SegFormer paper in TensorFlow/Keras
